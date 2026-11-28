@@ -79,4 +79,4 @@ confidential details.**
 
 ## Versions
 
-Current release: **v0.3.1**. Releases are tagged, so you can install a specific version or roll back.
+Current release: **v0.4.1**. Releases are tagged, so you can install a specific version or roll back.
